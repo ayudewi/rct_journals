@@ -11,7 +11,7 @@ https://doi.org/10.17605/OSF.IO/ZNQ28
 ## Study protocol
 
 ```text
-https://osf.io/b5g6v/
+https://osf.io/b5g6y/overview
 ```
 
 ## Analysis code
