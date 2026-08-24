@@ -24,7 +24,7 @@ https://osf.io/b5g6y/overview
 
 ## Output table in Excel
 - `Table 1.xlsx` - Study characteristic
-- `Table 2.xlsx` - Number of open data and open code
+- `Table 2.xlsx` - Number of manuscripts with open data and open code
 - `Table 3.xlsx` - Absolute risk difference
 
 ## Software and version
