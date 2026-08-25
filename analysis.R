@@ -139,6 +139,32 @@ rct |>
         count(study_arm) |>
         mutate(percent = round(n / sum(n) * 100, 1))
 
+# Manuscripts characteristic by study arm
+tbl10 <- tbl_summary(
+        rct,
+        by = study_arm,
+        include = c(
+                journal,
+                study_design,
+                data,
+                code
+        ),
+        label = list(
+                journal ~ "Journal",
+                study_design ~ "Study Design",
+                data ~ "Open Data",
+                code ~ "Open Code"
+        )
+)
+
+tbl10
+
+
+tbl10_df <- tbl10 |>
+        as_tibble()
+
+write_xlsx(tbl10_df, "Table 10.xlsx")
+
 # Reproducible manuscripts:
 df <- rct |>
         filter(reproducibility_status == "Reproducible") |>
