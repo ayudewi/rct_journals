@@ -23,7 +23,7 @@ https://osf.io/b5g6y/overview
 - `dataset_rct.xlsx`
 
 ## Output table in Excel
-- `Table 1.xlsx` - Study characteristic
+- `Table 1.xlsx` - Study population characteristic
 - `Table 2.xlsx` - Number of manuscripts with open data and open code
 - `Table 3.xlsx` - Absolute risk difference
 
