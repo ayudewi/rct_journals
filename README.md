@@ -1,4 +1,4 @@
-# Open Science Intervention in Journals
+# Open Science Checklist RCT study
 
 This repository contains the de-identified data and analysis code for the study evaluating an open science intervention in journals.
 
