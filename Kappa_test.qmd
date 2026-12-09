@@ -1,0 +1,47 @@
+---
+title: "Inter-Rater Reliability"
+format: html
+
+---
+
+```{r include = FALSE}
+knitr::opts_chunk$set(echo = FALSE, dpi = 600)
+```
+
+```{r setup, include = FALSE}
+if (!requireNamespace("pacman", quietly = TRUE)) {
+  install.packages("pacman")
+}
+
+pacman::p_load(
+  here,
+  readxl,
+  irr
+)
+```
+
+Below is the report for the reliability test of the Open Science checklist.
+
+Test Method: Light's kappa.
+
+## First paper test
+DOI Publication: https://doi.org/10.1136/bmjopen-2024-084305
+
+```{r}
+
+paper1 <- read_excel(here("pilot16.xlsx"))
+ratings1 <- as.data.frame(paper1[, 2:8])
+kappam.light(ratings1)
+
+```
+
+## Second paper test
+DOI Publication: https://doi.org/10.1136/bmjopen-2023-078551
+
+```{r}
+
+paper2 <- read_excel(here("pilot18.xlsx"))
+ratings2 <- as.data.frame(paper2[, 2:8])
+kappam.light(ratings2)
+
+```
