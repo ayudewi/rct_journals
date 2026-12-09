@@ -1,18 +1,20 @@
-# Open Science Checklist RCT study
+# RCT journals
 
-This repository contains the de-identified data and analysis code for the study evaluating an open science intervention in journals.
+This repository contains the de-identified data and analysis code for the RCT study evaluating an open science intervention in journals.
 
 ## Study registration
 
 ```text
 https://doi.org/10.17605/OSF.IO/ZNQ28
 ```
-
 ## Study protocol
 
 ```text
 https://osf.io/b5g6y/overview
 ```
+## Interrater reliability test of Open Science checklist
+- Data: `pilot16.xlsx` and `pilot18.xlsx`
+- Code: `Kappa_test.qmd`
 
 ## Analysis code
 
@@ -21,11 +23,6 @@ https://osf.io/b5g6y/overview
 ## Dataset
 
 - `dataset_rct.xlsx`
-
-## Output table in Excel
-- `Table 1.xlsx` - Study population characteristic
-- `Table 2.xlsx` - Number of manuscripts with open data and open code
-- `Table 3.xlsx` - Absolute risk difference
 
 ## Software and version
 R version 4.5.2
